@@ -21,7 +21,7 @@ pipeline {
         }
         stage('Health check') {
             steps {
-                sh 'curl --fail --retry 10 --retry-delay 3 --retry-all-errors http://localhost/health'
+                sh 'curl --fail --retry 10 --retry-delay 3 --retry-all-errors http://localhost:90/health'
             }
         }
     }
